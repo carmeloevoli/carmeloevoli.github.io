@@ -15,6 +15,8 @@ redirect_from:
 
     [Lecture notes, Part I (PDF)](/files/HEAPTh_LectureNotes_I.pdf)
 
+    [Lecture notes, Part II (PDF)](/files/HEAPTh_LectureNotes_II.pdf)
+
     Main page containing lecture notes can be found [[here]](https://carmeloevoli.github.io/heath-2324/)
     
     Detailed syllabus can be found [[here]](/syllabus/)
