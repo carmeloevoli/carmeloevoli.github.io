@@ -54,3 +54,35 @@ There are two lists of problems: one on radiative processes, one on transport an
     - Proton–proton interactions and pion production
     - The neutral-pion gamma-ray spectrum and the pion bump
     - Diffuse Galactic gamma-ray emission
+
+#### Part II – Cosmic-ray transport
+
+- **Lecture 6**. Galactic proton transport and the grammage
+    - The grammage pillar
+    - The diffusion equation for protons in the Galaxy
+    - The equilibrium solution
+- **Lecture 7**. Boundary conditions and primary nuclei
+    - The physical meaning of boundary conditions
+    - From number density to the phase-space distribution function
+    - The equilibrium spectrum of primary nuclei
+    - Strong versus weak spallation
+- **Lecture 8**. Secondary nuclei and spectral breaks
+    - The secondary-to-primary ratio
+    - The source term for a pure secondary
+    - The boron-to-carbon (B/C) ratio and the grammage
+    - Comparison with data
+    - The origin of spectral breaks
+- **Lecture 9**. Unstable nuclei and the cosmic-ray escape time
+    - The transport equation for beryllium-10
+    - The solution of the transport equation with radioactive decay
+    - The $^{10}$Be/$^{9}$Be ratio and the escape time
+- **Lecture 10**. Charged particle motion in turbulent magnetic fields I
+    - Unperturbed motion in a uniform magnetic field: helical orbits
+    - The magnetostatic approximation and the equation of motion for the pitch angle
+    - Gyroresonance and pitch-angle diffusion
+- **Lecture 11**. Charged particle motion in turbulent magnetic fields II
+    - The pitch-angle diffusion coefficient
+    - The magnetic turbulence power spectrum
+    - From pitch-angle diffusion to spatial diffusion
+    - Rigidity dependence of the spatial diffusion coefficient
+    - The mean free path of Galactic cosmic rays
