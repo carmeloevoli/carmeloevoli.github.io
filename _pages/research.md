@@ -25,10 +25,12 @@ work on the interpretation of precision data from AMS-02, and on the origin of t
 
 Recent work:
 
++ *Perpendicular transport in isotropic magnetic turbulence - The role of stochastic drifts*,
+Astronomy & Astrophysics **715**, A421 (2026) [[arXiv]](https://arxiv.org/abs/2610.13865)
 + *A Population View of the Cosmic-Ray Knee: The Role of Variance in Supernova Maximum Rigidities*,
 Physics and the Cosmos **1**, 8 (2026) [[arXiv]](https://arxiv.org/abs/2608.15892)
-+ *Transition from Diffusion to Drift-Dominated Cosmic Ray Transport and the Origin of the Knee*
-[[arXiv]](https://arxiv.org/abs/2606.28141)
++ *Transition from diffusion to drift-dominated cosmic ray transport and the origin of the knee*,
+Physical Review D **114**, 063060 (2026) [[arXiv]](https://arxiv.org/abs/2606.28141)
 + *Deciphering the Electron Spectral Hardening in AMS-02*, Astronomy **4**, 4 (2025)
 [[arXiv]](https://arxiv.org/abs/2502.19244)
 + *The environment of TeV halo progenitors*, Astronomy & Astrophysics **706**, A140 (2026)
@@ -49,7 +51,8 @@ Recent work:
 interaction models*, Astroparticle Physics **179**, 103239 (2026)
 [[arXiv]](https://arxiv.org/abs/2602.18118)
 + *Self-confinement of ultra-high-energy nuclei in cosmic filaments: implications for the UHECR
-spectrum and composition* [[arXiv]](https://arxiv.org/abs/2605.14869)
+spectrum and composition*, Astronomy & Astrophysics **714**, A72 (2026)
+[[arXiv]](https://arxiv.org/abs/2605.14869)
 + *The Impact of the Magnetised Cosmic Web on Ultra High Energy Cosmic Ray Propagation*
 [[arXiv]](https://arxiv.org/abs/2605.02324)
 + *Excitation of the nonresonant streaming instability around sources of ultrahigh-energy cosmic

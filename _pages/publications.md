@@ -15,16 +15,27 @@ Large collaboration papers (Pierre Auger, CTA) — more than 100 authors:
 [ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22evoli%2C%20c%22%20author_count%3A%5B100%20TO%20%2A%5D&sort=date%20desc%2C%20bibcode%20desc) ·
 [INSPIRE-HEP](https://inspirehep.net/literature?sort=mostrecent&size=100&q=a%20Carmelo.Evoli.1%20and%20ac%20100-%3E10000)
 
-Full CV: [PDF](/files/CEvoli_CV_Nov2026.pdf)
+[Complete refereed publication list (66 papers)](/publications/all/) · [Full CV (PDF)](/files/CEvoli_CV_Dec2026.pdf)
 
-As of September 2026: 61 articles and letters in refereed journals since 2007, >4.4k citations,
-h-index 36 (source: INSPIRE-HEP).
+As of December 2026, my CV lists 66 refereed publications since 2007, plus 4 publications
+with the CTA collaboration and 18 with the Pierre Auger collaboration. Current citation
+metrics are available through the ADS and INSPIRE-HEP links above.
 
-The papers below are a selection, grouped by topic rather than by date. Everything else is on ADS.
+The papers below are a selection, grouped by topic rather than by date. The complete list is available [here](/publications/all/).
 
 ### Cosmic-ray transport and self-generated turbulence ###
 
 <!-- TODO: one sentence on why this matters -->
+
++ F. Pucci, P. Blasi, O. Pezzi, **C. Evoli** and F. Malara,
+*Perpendicular transport in isotropic magnetic turbulence - The role of stochastic drifts*,
+Astronomy & Astrophysics **715**, A421 (2026)
+[[arXiv]](https://arxiv.org/abs/2610.13865) [[doi]](https://doi.org/10.1051/0004-6361/202661641)
+
++ L. E. Espinosa Castro, **C. Evoli** and P. Blasi,
+*Transition from diffusion to drift-dominated cosmic ray transport and the origin of the knee*,
+Physical Review D **114**, 063060 (2026)
+[[arXiv]](https://arxiv.org/abs/2606.28141) [[doi]](https://doi.org/10.1103/975j-ysz9)
 
 + **C. Evoli**,
 *A Population View of the Cosmic-Ray Knee: The Role of Variance in Supernova Maximum Rigidities*,
@@ -97,6 +108,11 @@ Physical Review D **103**, 123010 (2021)
 ### Ultra-high-energy cosmic rays: composition and propagation ###
 
 <!-- TODO: one sentence on why this matters -->
+
++ A. Cermenati, R. Aloisio and **C. Evoli**,
+*Self-confinement of ultrahigh-energy nuclei in cosmic filaments: Implications for the UHECR spectrum and composition*,
+Astronomy & Astrophysics **714**, A72 (2026)
+[[arXiv]](https://arxiv.org/abs/2605.14869) [[doi]](https://doi.org/10.1051/0004-6361/202660944)
 
 + **C. Evoli**, I. Vaiman, S. Petrera and F. Salamida,
 *Updated air-shower X<sub>max</sub> moment parametrizations for UHECR composition with latest hadronic interaction models*,

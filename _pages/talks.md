@@ -26,12 +26,16 @@ author_profile: true
 + *14th ICATPP Conference*, Villa Olmo, Italy, September 23-27, 2013, **International Advisory Committee**
 + *CASPAR: Cosmic-rays Acceleration, Sources and Propagation, A Rendez-vous*, Hamburg, Germany, September 10-19, 2013, **Main Organizer and Member of the Scientific Committee** [[website]](https://indico.desy.de/event/7169/)
 
-## Selected academic seminars and presentations ##
++ Member of the Local Organizing Committee for Colloquia at GSSI (2018–present).
++ Member of the Local Organizing Committee for Colloquia at SISSA (2008–2010).
+
+## Conference presentations and selected seminars ##
 
 ### 2026 ###
 
 + October 26, **Invited Talk** at [Academic Symposium for the 10th Anniversary of the LHAASO Collaboration](https://indico.ihep.ac.cn/event/30247/), Tianfu Cosmic Ray Research Center, Chengdu, China: *The Cosmic-Ray Knee after LHAASO: New Clues on Sources and Transport*
 + July 5-10, *Contributed talk* at [ISVHECRI 2026](https://agenda.infn.it/event/47390/), Lecce, Italy
++ May 24-30, **Invited Talk** at [Vulcano Workshop 2026 - Frontier Objects in Astrophysics and Particle Physics](https://agenda.infn.it/event/49673/), Ischia, Italy
 
 ### 2025 ###
 
@@ -84,7 +88,7 @@ author_profile: true
 + August 22-28, **Invited talk** at [Lomonosov Conference on Elementary Particle Physics](https://lomcon.ru/?page_id=204), Moscow, Russia
 + June 20, *Seminar* at [IRAP](https://www.irap.omp.eu/en/homepage-en/), Toulouse, France [[slides]](https://zenodo.org/record/3250782)
 + June 10-14, **Invited talk** at [New direction in Galactic Magnetism](https://conferences.ncl.ac.uk/galacticmagnetism/), Newcastle, UK [[meeting report]](https://www.nature.com/articles/s41550-019-0922-9?proof=t) [[slides]](https://zenodo.org/record/3244980)
-+ April 2-5, *Contributed talk* at IMAGINE meeting, Nijmegen, The Netherlands
++ April 2-5, **Invited/Review talk** at IMAGINE meeting, Nijmegen, The Netherlands
 + March 27-29, **Invited talk** at [Antideuteron 2019](https://indico.phys.hawaii.edu/event/1449/), Los Angeles, US [[slides]](https://zenodo.org/record/2613865)
 
 ### 2018 ###
@@ -108,13 +112,13 @@ author_profile: true
 
 + December 15, *Seminar* at [Innsbruck University](https://www.uibk.ac.at/sp-physik/), Innsbruck, Austria
 + December 7-9, **Invited talk** at [Searching for the sources of Galactic cosmic rays](http://www.apc.univ-paris7.fr/~semikoz/CosmicRays2016/conference.html), Paris, France 
-+ December 1-2, *Contributed talk* at 2nd Workshop on Anisotropic Cosmic Ray Diffusion, Montpellier, France
++ December 1-2, **Invited/Review talk** at 2nd Workshop on Anisotropic Cosmic Ray Diffusion, Montpellier, France
 + September 26-28, *Contributed talk* at [CII Congresso Nazionale della Società Italiana di Fisica](https://www.sif.it/attivita/congresso/102), Padova, Italy — **selected for the [Special Mention](https://www.sif.it/attivita/congresso/102/comunicazioni)**
 + September 19-23, *Contributed talk* at [Cosmic Ray Origin Beyond the Standard Models](http://www.crbtsm.eu), San Vito di Cadore, Italy [[slides]](http://mctp.mx/tibolla/Evoli_CRBTSM_2016.pdf)
 + September 12-16, *Contributed talk* at [TeVPA2016](https://indico.cern.ch/event/469963/), Geneva, Switzerland [[slides]](https://indico.cern.ch/event/469963/contributions/2293959/attachments/1337829/2013218/Evoli_TeVPA2016.pdf)
 + June 7, *Seminar* at [LUPM](https://www.lupm.in2p3.fr/en/homepage/), Montpellier, France
-+ May 22-28, *Contributed talk* at [Vulcano Workshop 2016](http://www.lnf.infn.it/conference/vulcano2016/), Vulcano Island, Italy [[slides]](https://agenda.infn.it/event/10576/contributions/3858/attachments/2875/3163/Evoli_Vulcano_2016_compressed.pdf)
-+ January 18-22, *Contributed talk* at [Physics of Cosmic Dawn and Reionization in the SKA Era](https://www.sexten-cfa.eu/event/physics-of-cosmic-dawn-and-reionization-in-the-ska-era/), Sesto, Italy
++ May 22-28, **Invited/Review talk** at [Vulcano Workshop 2016](http://www.lnf.infn.it/conference/vulcano2016/), Vulcano Island, Italy [[slides]](https://agenda.infn.it/event/10576/contributions/3858/attachments/2875/3163/Evoli_Vulcano_2016_compressed.pdf)
++ January 18-22, **Invited/Review talk** at [Physics of Cosmic Dawn and Reionization in the SKA Era](https://www.sexten-cfa.eu/event/physics-of-cosmic-dawn-and-reionization-in-the-ska-era/), Sesto, Italy
 
 ### 2015 ###
 
@@ -127,3 +131,57 @@ author_profile: true
 + February 16-27, *Contributed talk* at [Dark Matter: Astrophysical Probes, Laboratory Tests, and Theory Aspects](https://indico.cern.ch/event/369005/overview), Munich, Germany [[slides]](https://indico.cern.ch/event/369005/contributions/1788166/attachments/734214/1007337/Evoli_21cm.pdf),   
 + January 26-30, **Invited talk** at [Cosmic-ray Anisotropy Workshop 2015](http://helio_cr.tp4.rub.de/CRA-2015/home.php), Bad Honnef, Germany
 + January 21-23, *Contributed talk* at [SUGAR 2015](https://indico.cern.ch/event/332221/overview), Geneva, Switzerland [[slides]](https://indico.cern.ch/event/332221/contributions/1718353/attachments/647572/890694/EvoliSUGAR15.pdf)
+
+### 2014 ###
+
++ **Invited/Review talk** at *C Congresso della Società Italiana di Fisica*, Pisa, Italy, September 22-26, 2014
++ *Contributed talk* at *TeVPA 2014/iDM*, Amsterdam, The Netherlands, June 23-28, 2014
+
+### 2013 ###
+
++ **Invited/Review talk** at *The future of dark matter astro-particle physics: insights and perspectives*, Trieste, Italy, October 8-11, 2013
++ *Contributed talk* at *The Dark Side of the Universe*, Trieste, Italy, October 14-17, 2013
++ *Contributed talk* at *Anisotropic Universe*, Amsterdam, The Netherlands, September 25-27, 2013
+
+### 2012 ###
+
++ *Contributed talk* at *DarkAttack2012*, Ascona, Switzerland, July 15-20, 2012
++ *Contributed talk* at *Epoch of Reionization 2012*, Strasbourg, France, April 23-27, 2012
+
+### 2011 ###
+
++ **Invited/Review talk** at *Multi-Messenger Astronomy of Cosmic Rays*, Beijing, China, April 11-14, 2011
+
+### 2010 ###
+
++ **Invited/Review talk** at *CRF 2010*, Hamburg, Germany, November 10-12 2010 [[website](https://indico.desy.de/event/3210/)]
++ *Contributed talk* at *SciNeGHE 2010*, Trieste, Italy, September 8-10 2010
++ *Contributed talk* at *GGI workshop on Dark Matter*, Florence, Italy, May 10-15 2010.
++ *Contributed talk* at *Cosmological Reionization*, Allahabad, India, February 16-20 2010
++ *Contributed talk* at *The High Redshift Universe: A Multi-Wavelength View*, Aspen, Colorado, February 7-13 2010
+
+### 2009 ###
+
++ *Contributed talk* at *31st International Conference on Cosmic Rays (ICRC)*, Łódź, Poland, July 7-15 2009
++ *Contributed talk* at *TANGO in PARIS*, Paris, France, May 4-6 2009
+
+### 2008 ###
+
++ *Contributed talk* at *Advanced School in High Performance and Grid Computing*, Trieste, Italy, November 3-14, 2008.
++ *Contributed talk* at *XXIVth IAP Colloquium: Far away, light in the Universe beyond redshift three*, Paris, France, July 7-11 2008
++ *Contributed talk* at *AGN feedback workshop*, Vulcano, Italy, May 18-22 2008.
++ *Contributed talk* at *Astronomy in the next decade: synergies with SKA*, Bonn, Germany, April 14-18, 2008.
+
+### 2006 ###
+
++ *Contributed talk* at *National School of Astrophysics: Galaxy clusters - Plasma astrophysics*, Trieste (TS), Italy, October 1-6, 2006.
++ *Contributed talk* at *XCII Congresso Nazionale della Società Italiana di Fisica*, Torino, Italy, September 18-23, 2006
++ *Contributed talk* at *4th Workshop on Science with the New Generation of High Energy Gamma-ray Experiments*, Isola d’Elba, Italy, June 20-22, 2006.
+
+### 2005 ###
+
++ *Contributed talk* at *National School of Astrophysics: Large field observational cosmology - Scale distance*, S.Agata sui due Golfi (NA), Italy, May 8-13, 2005.
+
+### 2004 ###
+
++ *Contributed talk* at *National School of Astrophysics; Cosmological Parameters - Extrasolar Planets*, Asiago (VI), Italy, September 5-11, 2004.
